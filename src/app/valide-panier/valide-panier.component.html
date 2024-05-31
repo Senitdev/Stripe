@@ -1,0 +1,31 @@
+<nav>
+  <table>
+    <thead>
+      <th>
+        ref
+      </th>
+      <th>
+        Libellé
+      </th>
+      <th>Qté</th>
+      <th>Prix</th>
+      <th>Actions</th>
+    </thead>
+<tbody>
+  <tr *ngFor="let prod of listePanier">
+    <td>{{prod.idProduit}}</td>
+    <td>{{prod.libelleProduit}}</td>
+    <td>{{prod.qte}}</td>
+    <td>{{prod.prix}}</td>
+    <td><button class="btn-supprimer" (click)="deleteProduit(prod.id)">supprimer</button></td>
+  </tr>
+  <tr>
+    <td>Solde<td>
+      <td></td>
+      <td><b>{{montantTTc}}</b></td>
+      <td></td>
+      </tr>
+</tbody>
+  </table>
+  <button class="btn-valider" (click)="validerPaiement()" [mat-dialog-close]="true" >Payer {{ montantTTc}}</button>
+</nav>

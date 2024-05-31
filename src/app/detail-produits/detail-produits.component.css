@@ -1,0 +1,30 @@
+.contenu{
+  width: 400px;
+  display: grid;
+  grid-template-areas: "details imageProduit";
+}
+
+.details{
+  grid-area: details;
+}
+.imageProduit{
+  grid-area: imageProduit;
+}
+img{
+  width: 70%;
+  height: auto;
+  object-fit: cover;
+}
+.btn-achat{
+  width: 90%;
+  height: 30px;
+  background-color: green;
+  border: 2px solid green;
+  color: white;
+  font-size: 18px;
+  border-radius: 5px;
+  padding: 5px;
+}
+li{
+  list-style: none;
+}

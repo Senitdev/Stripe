@@ -1,0 +1,29 @@
+<nav>
+<div class="header">
+<div class="btn-profil">
+  <mat-icon>account_circle</mat-icon>Papa
+</div>
+<div class="btn-shop">
+  <mat-icon (click)="afficherPanier()">shopping_cart</mat-icon>
+</div>
+</div>
+<div class="content">
+
+    <div class="contentProduit">
+      <ul *ngFor="let prod of ListeProd">
+      <div class="produit">
+        <li><img src={{this.Image+prod.id}} alt="image produit" (click)="details(prod.id)">{{prod.libelle}} <b>{{prod.prix}} USD</b></li>
+      </div>
+    </ul>
+    </div>
+
+</div>
+<div class="footer">
+  <div class="box1">DISCUTER AVEC NOUS</div>
+  <div class="box1">SERVICE CLIENT</div>
+  <div class="box1">CENTRE D'ASSISTANCE</div>
+  <div class="box1">DEVENEZ VENDEUR</div>
+  <p id="copyright">Copy right:Tous Droit réservés</p>
+</div>
+
+</nav>

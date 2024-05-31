@@ -1,0 +1,34 @@
+<div class="container">
+  <p align="center">ADMINISTRATION DES PRODUITS</p>
+  <button class="btn-boutique" (click)="boutique()">Visiter boutique</button>
+  <button class="btn-add" (click)="addProduit()">Ajouter</button>
+  <table>
+    <thead>
+      <th>ID</th>
+      <th>Libelle</th>
+      <th>Description</th>
+      <th>Qte</th>
+      <th>Prix</th>
+      <th>Details</th>
+      <th>Actions</th>
+      <th>Promotion</th>
+    </thead>
+    <tbody>
+      <tr *ngFor="let prod of listProduit">
+        <td>{{prod.id}}</td>
+        <td>{{prod.libelle}}</td>
+        <td>{{prod.description}}</td>
+        <td>{{prod.qte}}</td>
+        <td>{{prod.prix}}</td>
+        <td><button class="btn-details">Details</button></td>
+        <td><button class="btn-delete" (click)="deleProduit(prod.id)">Supprimer</button></td>
+        <td><button class="btn-promotion">Promotion</button></td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="pagination">
+  <mat-paginator #paginator [pageSize]="pageSize" [pageSizeOptions]="[5, 10, 20]" [showFirstLastButtons]="true" [length]="totalSize"
+  [pageIndex]="currentPage" (page)="pageEvent = handlePage($event)">
+</mat-paginator>
+</div>
+</div>

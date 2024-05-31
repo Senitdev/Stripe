@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajout de produit</title>
+</head>
+<body>
+<div class="formGroup">
+  <form [formGroup]="formProduit">
+    <label>Photo du produit</label>
+    <input type="file" class="choix-fichier" (change)="onSelectFile($event)">
+    <label>Libellé</label>
+    <input type="text" placeholder="libelle" formControlName="libelle" required="">
+    <label>Désignation</label>
+    <input type="text" placeholder="designation" formControlName="description" required>
+    <label>Qté en stock</label>
+    <input type="number" formControlName="qte" required="">
+    <label>Prix Unitaire</label>
+    <input type="text" placeholder="Prix unitaire" formControlName="prix" required="">
+
+    <button class="btn-valider" [disabled]="formProduit.invalid" (click)="sendFile()" [mat-dialog-close]="true">Valider</button>
+  </form>
+</div>
+</body>
+</html>

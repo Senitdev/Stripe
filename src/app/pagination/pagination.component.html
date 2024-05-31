@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pagination</title>
+</head>
+<body>
+  <table>
+    <thead>
+      <th>ID</th>
+      <th>Libelle</th>
+      <th>Qte</th>
+      <th>Prix</th>
+    </thead>
+    <tbody>
+      <tr *ngFor="let prod of listeProduit">
+        <td>{{prod.id}}</td>
+        <td>{{prod.libelle}}</td>
+        <td>{{prod.qte}}</td>
+        <td>{{prod.prix}}</td>
+      </tr>
+    </tbody>
+  </table>
+  <mat-paginator #paginator [pageSize]="pageSize" [pageSizeOptions]="[5, 10, 20]" [showFirstLastButtons]="true" [length]="totalSize"
+    [pageIndex]="currentPage" (page)="pageEvent = handlePage($event)">
+</mat-paginator>
+</body>
+</html>

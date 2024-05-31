@@ -1,0 +1,22 @@
+
+<mat-dialog-content class="mat-typography">
+  <div class="contenu">
+    <div class="details">
+      <ul>
+        <li>{{produit.libelle}}</li>
+        <li>{{produit.description}}</li>
+
+       </ul>
+    </div>
+   <div class="imageProduit">
+    <ul>
+  <img src={{this.Image+id}} alt="image produit">
+    <li>Prix : <b>{{produit.prix}}</b></li>
+    </ul>
+
+   </div>
+
+  </div>
+  <button class="btn-achat" (click)="ajouterPanier()" [mat-dialog-close]="true" >Acheter</button>
+</mat-dialog-content>
+
