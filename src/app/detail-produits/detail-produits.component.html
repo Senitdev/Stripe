@@ -11,12 +11,20 @@
    <div class="imageProduit">
     <ul>
   <img src={{this.Image+id}} alt="image produit">
-    <li>Prix : <b>{{produit.prix}}</b></li>
+    @if(produit.prixpromo<1){
+      <li>Prix : <b>{{produit.prix}}</b></li>
+    }@else {
+      <li>Prix : <b>{{produit.prixpromo}}</b></li>
+    }
+
     </ul>
 
    </div>
 
   </div>
   <button class="btn-achat" (click)="ajouterPanier()" [mat-dialog-close]="true" >Acheter</button>
+  <mat-icon [mat-dialog-close]="true">
+    close
+  </mat-icon>
 </mat-dialog-content>
 

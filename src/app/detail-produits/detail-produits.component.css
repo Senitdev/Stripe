@@ -28,3 +28,9 @@ img{
 li{
   list-style: none;
 }
+mat-icon{
+  position: absolute;
+  right: 10%;
+  top: 10%;
+  cursor: pointer;
+}

@@ -34,5 +34,5 @@ async pay():Promise<void> {
     }
   );
 }
-
+//mise a jour du panier au niveau back office
 }

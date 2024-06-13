@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liste catégorie</title>
+</head>
+<body>
+<button class="btn_add" (click)="addCategorie()"> Ajouter</button>
+  <table>
+  <thead>
+    <th>
+      ID
+    </th>
+    <th>
+      Désignation
+    </th>
+    <th>
+      Icone
+    </th>
+    <th>
+        Actions
+    </th>
+  </thead>
+  <tbody>
+    <tr *ngFor="let item of listeCategore">
+      <td>
+       {{item.id}}
+      </td>
+      <td>
+        {{item.libelle}}
+      </td>
+      <td>
+        {{item.icone}}
+      </td>
+      <td>
+        <button  class="btn_delete" (click)="supprimer(item.id)">Supprimer</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

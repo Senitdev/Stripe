@@ -38,9 +38,14 @@ public FormPanier=new FormGroup({
 }
 )
 ajouterPanier(){
+
   this.FormPanier.value.libelleProduit=this.produit.libelle;
   this.FormPanier.value.qte="1";
-  this.FormPanier.value.prix=this.produit.prix;
+  if(this.produit.prixpromo>1){
+    this.FormPanier.value.prix=this.produit.prixpromo;
+  }else{
+    this.FormPanier.value.prix=this.produit.prix;
+  }
   this.FormPanier.value.login=this.produitService.loginActive;
   this.FormPanier.value.statut="Encours"
   this.produitService.addPanier(this.FormPanier.value).subscribe({

@@ -1,13 +1,18 @@
 table{
   width: 80%;
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid black;
+  border-radius: 5px;
 }
 thead{
-  background-color: black;
-  color: white;
   font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  padding: 5px;
 }
-tbody{
-  background-color: antiquewhite;
+tr,td{
+ border-bottom: 1px solid rgb(75, 71, 71);
+ margin: 0px;
 }
 .btn-details,.btn-delete,.btn-promotion{
   width: 100%;
@@ -17,6 +22,7 @@ tbody{
   margin: 2px solid gray;
   font-size: 15px;
   padding: 5px;
+  cursor: pointer;
 }
 .btn-details{
   background-color: rgb(136, 214, 136);
@@ -36,4 +42,7 @@ background-color: rgb(241, 77, 110);
   position: relative;
   right:500px;
   background-color: rgb(206, 151, 80);
+}
+.btn-promotion{
+  color: black;
 }

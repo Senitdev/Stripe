@@ -1,28 +1,56 @@
 <nav>
 <div class="header">
-<div class="btn-profil">
-  <mat-icon>account_circle</mat-icon>Papa
+<div class="titre">
+  TECHNO JOURNEE SPECIALE
 </div>
-<div class="btn-shop">
-  <mat-icon (click)="afficherPanier()">shopping_cart</mat-icon>
+<div class="telephone">
+  Appeler Pour commander <br><mat-icon>settings_phone</mat-icon>  338285301
 </div>
+</div>
+<div class="info">
+</div>
+<div class="recherche">
+  <input  type="text" class="input_search"  name="recherche" placeholder="Cherchez un produit,une marque , description" [(ngModel)]="searchKey">
+  <button class="btn_search" (click)="chercheProduit(searchKey)">RECHERCHER</button>
+
+    <mat-icon (click)="afficheHistorique()">perm_identity</mat-icon>
+    <label>Bonjour,{{login}}</label>
+    <mat-icon (click)="afficherPanier()">shopping_cart</mat-icon>
+</div>
+<div class="accueil">
+  <div class="pub">
+    SAMSUNG GALAXY<br>
+    <h4>A 50 RAM 4GO </h4>
+    <h3>55000CFA</h3>
+  </div>
+</div>
+<div class="sidemenu">
+ <ul *ngFor="let item of ListeSideMenu">
+  <li>
+    <menu>
+<mat-icon>{{item.icone}}</mat-icon> <button class="btn_link" (click)=" GetProduitParCategorie(item.libelle)">{{item.libelle}}</button>
+</menu>
+  </li>
+ </ul>
 </div>
 <div class="content">
 
     <div class="contentProduit">
       <ul *ngFor="let prod of ListeProd">
       <div class="produit">
-        <li><img src={{this.Image+prod.id}} alt="image produit" (click)="details(prod.id)">{{prod.libelle}} <b>{{prod.prix}} USD</b></li>
+        @if(prod.prixpromo<1){
+          <li><img src={{this.Image+prod.id}} alt="image produit" (click)="details(prod.id)">{{prod.libelle}} <b>{{prod.prix}} USD</b> </li>
+        }
+        @else {
+          <li><img src={{this.Image+prod.id}} alt="image produit" (click)="details(prod.id)">{{prod.libelle}} <div id="promo">{{prod.prix}} USD</div> <b>{{prod.prixpromo}}</b>  </li>
+        }
+
       </div>
     </ul>
     </div>
 
 </div>
 <div class="footer">
-  <div class="box1">DISCUTER AVEC NOUS</div>
-  <div class="box1">SERVICE CLIENT</div>
-  <div class="box1">CENTRE D'ASSISTANCE</div>
-  <div class="box1">DEVENEZ VENDEUR</div>
   <p id="copyright">Copy right:Tous Droit réservés</p>
 </div>
 

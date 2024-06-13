@@ -4,6 +4,7 @@ import { MatDialog } from '@angular/material/dialog';
 import { MatPaginator, MatPaginatorModule } from '@angular/material/paginator';
 import { Router } from '@angular/router';
 import { AjoutProduitComponent } from '../ajout-produit/ajout-produit.component';
+import { PromoComponent } from '../promo/promo.component';
 import { ProduitService } from '../service/produit.service';
 
 @Component({
@@ -52,7 +53,7 @@ this.produitService.supprimerProduit(id).subscribe({
 
  }
  addProduit(){
-const refDialogue=this.dialogue.open(AjoutProduitComponent,{ width:'600px'});
+const refDialogue=this.dialogue.open(AjoutProduitComponent,{ width:'700px'});
 refDialogue.afterClosed().subscribe(result => {
   if(result==true){
     this.produitService.getAllProduit().subscribe((response) => {
@@ -78,5 +79,21 @@ this.route.navigateByUrl("/produit");
     const start = this.currentPage * this.pageSize;
     const part = this.array.slice(start, end);
     this.listProduit = part;
+  }
+  promo(id:string){
+    this.produitService.idService=id;
+    const ref=this.dialogue.open(PromoComponent,{ height: '40%',
+      width: '520px'});
+      ref.afterClosed().subscribe(result => {
+        if(result==true){
+          this.produitService.getAllProduit().subscribe((response) => {
+            this.listProduit = response;
+            this.listProduit.paginator = this.paginator;
+            this.array = response;
+            this.totalSize = this.array.length;
+            this.iterator();
+          });
+        }
+      });
   }
 }

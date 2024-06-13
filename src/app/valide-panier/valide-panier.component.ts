@@ -21,7 +21,7 @@ export class ValidePanierComponent implements OnInit{
   montantTTc=0;
   qteTotal=0;
   ngOnInit(): void {
-  this.produitService.getPanier(this.produitService.loginActive).subscribe({
+  this.produitService.getPanier(this.produitService.loginActive,"Encours").subscribe({
     next:data=>{
       this.listePanier=data;
       this.filterProduit=this.listePanier;
@@ -33,6 +33,9 @@ export class ValidePanierComponent implements OnInit{
     }
   })
  }
+ updatePanier(){
+  return this.produitService.miseAjourPanier();
+}
  montant(){
   this.listePanier.forEach((element: any) => {
     this.montantTTc+=element.prix;
@@ -50,7 +53,7 @@ export class ValidePanierComponent implements OnInit{
         quantity:1,
         client:this.produitService.loginActive,
         cancelUrl:'http://localhost:4200/cancel',
-        successUrl:'http://localhost:4200/produit'
+        successUrl:'http://localhost:4200/success'
       };
       const stripe=await this.stripePromise;
   //api call
@@ -59,9 +62,11 @@ export class ValidePanierComponent implements OnInit{
       stripe?.redirectToCheckout({
         sessionId:data.id,
       });
-    }
+
+    },
   );
     }
+
   }
 
   //Supprimer un objet du panier
@@ -74,7 +79,7 @@ export class ValidePanierComponent implements OnInit{
       this.montantTTc=0;
       alert("Produit supprimer avec succès");
      /* this.listePanier=this.filterProduit.filter(p=>p.id!=idProd);*/
-     this.produitService.getPanier(this.produitService.loginActive).subscribe({
+     this.produitService.getPanier(this.produitService.loginActive,"Encours").subscribe({
       next:data=>{
         this.listePanier=data;
         this.montant();

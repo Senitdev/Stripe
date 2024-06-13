@@ -1,6 +1,9 @@
 nav{
   display: grid;
+  margin: 0px;
   grid-template-areas: "header header header"
+                        "info info info"
+                        "recherche recherche recherche"
                         "sidemenu contenu contenu"
                         "footer footer footer";
 }
@@ -19,34 +22,141 @@ img:hover{
 }
 
 .header{
-  background-color:gray;
+  background-color:orange;
   width: 100%;
-  height: 100px;
+  height: 60px;
   grid-area: header;
+}
+.info{
+  width: 100%;
+  height: 25px;
+  background-color: rgb(201, 183, 160);
+  grid-area: info;
+
+}
+.recherche{
+  position: sticky;
+  top: 0px;
+  background-color: white;
+  width: 100%;
+  height: 50px;
+  grid-area: recherche;
+   z-index: 1;
+}
+.input_search{
+  width: 25%;
+  height: 30px;
+  position: relative;
+  left: 25%;
+  margin: 5px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+.btn_search{
+  background-color:orange;
+  position: relative;
+  left:25%;
+  width: 10%;
+  height: 35px;
+  border-radius: 5px;
+  border: 2px solid transparent;
+  color: white;
+  font-weight: bold;
+  box-shadow: 5px;
+  cursor: pointer;
+}
+.titre{
+  font-size: 40px;
+  color: white;
+ font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+ padding: 15px;
+ margin: 5px;
+}
+.telephone{
+  width: 300px;
+   height:60px ;
+  font-size: 20px;
+  position: relative;
+  left: 72%;
+   bottom: 100%;
+   font-size: 20px;
+   background-color: lightblue;
+   word-spacing: 2pt;
+   text-wrap: nowrap;
+}
+.telephone>mat-icon{
+  cursor: pointer;
 }
 .sidemenu{
 grid-area: sidemenu;
-background-color: aqua;
-height: 100%;
-width: 100%;
+background-color: white;
+width:300px;
+border: 2px solid rgb(192, 180, 180);
+padding: 1px;
+border-radius: 5px;
+position: relative;
+left: 2%;
+height: 400px;
+}
+.accueil{
+  grid-area: accueil;
+  width:75%;
+  height:420px;
+  background-color:lightblue;
+  position: fixed;
+  top: 22%;
+  left:25%;
+  display: none;
+
+}
+.pub{
+  width: 40%;
+background-color: orange;
+color: white;
+font-weight: bold;
+height: 200px;
+border-bottom-right-radius: 60%;
+text-align: center;
+text-decoration-style: double;
+font-size: 30px;
+cursor: pointer;
+padding:10%;
+word-spacing: 5px;
 }
 .content{
   grid-area: contenu;
   height:100% ;
-  width: 100%;
+  width: 98%;
+  background-color: antiquewhite;
+  position: relative;
+left: 2%;
 }
 .footer{
   grid-area: footer;
   width: 100%;
-  height: 100px;
+  height: 500px;
   background-color: rgb(221, 215, 250);
   position: relative;
   top: 10px;
+}
+.footer>p{
+  text-align: center;
+  font-size: 18px;
+  padding: 10px;
 }
 .produit{
 grid-area: produit;
   width: 100px;
   height: 150px;
+  cursor: pointer;
+
+}
+.produit:hover,#promo:hover{
+  box-shadow: 2px 2px 2px gray;
+  border-radius: 5px;
+  background-color: linen;
+  width: 150px;
+  height: auto;
 }
 li{
   list-style: none;
@@ -59,17 +169,43 @@ li{
         justify-content:left;
  /* grid-template-areas: "produit produit produit produit produit produit";*/
 }
-.btn-shop{
-  position: absolute;
+.recherche>mat-icon,.recherche>label{
+  cursor: pointer;
+  left: 25%;
+  position: relative;
+  top:5px;
+  padding-left: 10px;
+}
+.recherche>label{
+top: 1px;
+font-family: 'Times New Roman', Times, serif;
+font-size: 18px;
+}
+menu{
+  position: relative;
   right: 20%;
-  padding-top: 20px;
-  margin: 8px;
+}
+menu>a{
+  position: relative;
+  bottom:5px;
+  text-decoration: none;
+  padding: 5px;
+}
+menu>.btn_link:hover{
+  color: rgb(240, 196, 114);
   cursor: pointer;
 }
-.btn-profil{
-  position: absolute;
-  right: 10%;
-  margin: 5px;
-  padding-top: 20px;
-  cursor: pointer;
+
+.btn_link{
+  background-color: white;
+  color: black;
+  border: 2px solid white;
+  font-size: 15px;
+  padding: 5px;
+  position: relative;
+  bottom:5px;
+}
+#promo{
+  text-decoration:line-through;
+  font-weight: bold;
 }

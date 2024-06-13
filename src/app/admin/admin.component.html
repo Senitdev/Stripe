@@ -9,6 +9,7 @@
       <th>Description</th>
       <th>Qte</th>
       <th>Prix</th>
+      <th>Prix promo</th>
       <th>Details</th>
       <th>Actions</th>
       <th>Promotion</th>
@@ -20,9 +21,10 @@
         <td>{{prod.description}}</td>
         <td>{{prod.qte}}</td>
         <td>{{prod.prix}}</td>
+        <td>{{prod.prixpromo}}</td>
         <td><button class="btn-details">Details</button></td>
         <td><button class="btn-delete" (click)="deleProduit(prod.id)">Supprimer</button></td>
-        <td><button class="btn-promotion">Promotion</button></td>
+        <td><button class="btn-promotion" (click)="promo(prod.id)">Promotion</button></td>
       </tr>
     </tbody>
   </table>

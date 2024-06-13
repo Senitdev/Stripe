@@ -1,0 +1,30 @@
+<p>Historique commande</p>
+<table>
+  <thead>
+    <th>Id</th>
+    <th>Designation article</th>
+    <th>Qté</th>
+    <th>Montant</th>
+    <th>Date</th>
+  </thead>
+  <tbody>
+    <tr *ngFor="let item of ListePanier">
+      <td>
+        {{item.id}}
+      </td>
+      <td>
+        {{item.libelleProduit}}
+      </td>
+      <td>
+        {{item.qte}}
+      </td>
+      <td>
+        {{item.prix}}
+      </td>
+      <td>
+        {{item.date}}
+      </td>
+    </tr>
+  </tbody>
+</table>
+

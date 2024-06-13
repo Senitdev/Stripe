@@ -1,0 +1,10 @@
+<nav>
+  <form [formGroup]="formCategorie">
+<label>Categorie</label>
+<input type="text" formControlName="libelle" required>
+<label>Nom de l'icone</label>
+<input type="text" formControlName="icone" required="">
+<button [disabled]="!formCategorie.valid" (click)="addCategorie()">Enregistrer</button>
+  </form>
+</nav>
+

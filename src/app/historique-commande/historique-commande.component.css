@@ -1,0 +1,17 @@
+p{
+  text-align: center;
+}
+table{
+  width: 70%;
+  padding: 10px;
+  position: relative;
+  left: 15%;
+  border: 2px solid black;
+}
+thead{
+  background-color: beige;
+  font-weight: bold;
+}
+td{
+  border: 1px solid gray;
+}

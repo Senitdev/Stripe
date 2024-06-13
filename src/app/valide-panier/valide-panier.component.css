@@ -1,4 +1,7 @@
-.btn-valider{
+table{
+  padding: 10px;
+}
+.btn-valider,.btn-fermer{
   padding: 5px;
   width: 95%;
    height: 35px;
@@ -8,6 +11,11 @@
    color: white;
    font-size: 18px;
    border: 2px solid white;
+   cursor: pointer;
+}
+.btn-fermer{
+  background-color: rgb(190, 84, 105);
+  cursor: pointer;
 }
 thead{
   background-color: black;

@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, Output } from '@angular/core';
 
 @Component({
   selector: 'app-test',
@@ -8,8 +8,8 @@ import { Component, OnInit } from '@angular/core';
   styleUrl: './test.component.css'
 })
 export class TestComponent implements OnInit {
+  @Output() prenom="";
   ngOnInit(): void {
-    console.log("je suis la");
   }
 
 }

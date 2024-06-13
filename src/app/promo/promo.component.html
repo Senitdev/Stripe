@@ -1,0 +1,14 @@
+<nav>
+<mat-dialog-content class="mat-typography">
+<form [formGroup]="formpromo">
+  <label>{{prod.libelle}}</label>
+  <label>Prix actuel :<b>{{ prod.prix}}</b> </label><br>
+  <label>Prix promo</label>
+  <input type="number" formControlName="promo">
+  <button (click)="validePromo()" [mat-dialog-close]="true">Valider</button>
+</form>
+</mat-dialog-content>
+<mat-icon [mat-dialog-close]="true">
+  close
+</mat-icon>
+</nav>

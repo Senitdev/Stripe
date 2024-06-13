@@ -1,0 +1,35 @@
+nav{
+  margin:0;
+  padding: 5px;
+}
+table{
+  width: 50%;
+  padding: 5px;
+}
+thead{
+  background-color: black;
+  color: white;
+}
+tbody{
+  background-color: aliceblue;
+  margin: 5px;
+}
+.btn_add,.btn_delete{
+
+  height: 32px;
+  border-radius: 5px;
+  border: 1px solid lightblue;
+  color:white;
+  padding: 5px;
+}
+.btn_add{
+  background-color: rgb(78, 236, 78);
+  width: 10%;
+  position: relative;
+  left: 2%;
+
+}
+.btn_delete{
+  background-color: crimson;
+  width: 100%;
+}
