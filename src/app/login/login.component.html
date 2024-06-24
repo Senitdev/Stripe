@@ -1,1 +1,27 @@
-<p>login works!</p>
+<nav>
+  <img src="assets/images/cadeau.png">
+<h1>Bienvenue chez ma boutique</h1>
+  <form [formGroup]="formLogin">
+    <div>
+      <label for=""> Login</label>
+      <input type="text"  placeholder="Login or Username" formControlName="login">
+      @if(slogin!=""){
+        <span>{{slogin}}</span>
+      }
+
+    </div>
+   <div>
+    <label>Password</label>
+    <input type="password" formControlName="password">
+    @if(pass!=""){
+      <span>{{pass}}</span>
+    }
+   </div>
+   <div>
+    <button class="btn_loger" (click)="sloger()">Se loguer</button>
+   </div>
+   <div>
+    <p><a  [routerLink]="['/inscription']" routerLinkActive="router-link-active" >S'inscrire</a></p>
+   </div>
+  </form>
+</nav>

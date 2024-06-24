@@ -1,23 +1,33 @@
 .formGroup{
-  width: 100%;
+  width: 80%;
   margin: 10px;
 }
 label,input{
 width: 100%;
-padding: 5px;
+padding: 10px;
 }
 input,select{
-  height: 25px;
+  height: 15px;
   border-radius: 5px;
-}
-select{
-  width: 98%;
 }
 .btn-valider{
   width: 100%;
-  height: 25px;
+  height: 30px;
+  padding: 10px;
   background-color: green;
   color: white;
   border-radius: 5px;
   margin: 2px solid lightgreen;
+}
+/* <select> styles */
+select {
+  width: 35rem;
+  border-radius: 0.25em;
+  cursor: pointer;
+  height: 30px;
+
+}
+.select{
+  position: relative;
+  padding: 10px;
 }

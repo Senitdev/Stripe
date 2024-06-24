@@ -1,0 +1,40 @@
+<nav>
+  <img src="assets/images/cadeau.png">
+ <h1>Inscription au boutique du coins</h1>
+  <form [formGroup]="formInscris">
+    <div>
+      <input type="text" placeholder="Prénom" formControlName="prenom">
+    </div>
+    <div>
+      <input type="text" placeholder="nom" formControlName="nom">
+    </div>
+    <div>
+      <input type="text" placeholder="Mobile" formControlName="mobile">
+    </div>
+    <div>
+      <input type="text" placeholder="Adresse livraison" formControlName="adresse">
+    </div>
+    <div>
+      <input type="email" placeholder="Email" formControlName="email">
+    </div>
+    <div>
+      <input type="text" placeholder="Username" formControlName="username">
+    </div>
+    <div>
+      <input type="password" placeholder="password" formControlName="password">
+    </div>
+    <div>
+      <input type="password" placeholder="Confirm password" formControlName="confirmpass">
+      @if(formInscris.value.confirmpass!="" && formInscris.value.password!=formInscris.value.confirmpass){
+        <span>Les deux mots de passe ne correspond pas !</span>
+      }
+    </div>
+    <div>
+      <button class="btn_inscrire" [disabled]="!formInscris.valid" (click)="inscrire()">S'inscrire</button>
+    </div>
+  </form>
+  @if(Errormessage!=""){
+    <span><li>{{Errormessage}}</li></span>
+  }
+</nav>
+

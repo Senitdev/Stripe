@@ -77,7 +77,7 @@ afficheHistorique() {
   return this.router.navigateByUrl("/login");
   }else{
     //return this.router.navigateByUrl("/historique/"+this.produitService.loginActive)
-  const openDialogue=this.dialog.open(HistoriqueCommandeComponent,{width:'700px',height:'25%'});
+  const openDialogue=this.dialog.open(HistoriqueCommandeComponent,{width:'700px'});
    return null;
   }
 

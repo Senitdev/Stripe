@@ -9,6 +9,7 @@ import { Component, OnInit, Output } from '@angular/core';
 })
 export class TestComponent implements OnInit {
   @Output() prenom="";
+
   ngOnInit(): void {
   }
 

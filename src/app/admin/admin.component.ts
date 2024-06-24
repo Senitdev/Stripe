@@ -53,7 +53,7 @@ this.produitService.supprimerProduit(id).subscribe({
 
  }
  addProduit(){
-const refDialogue=this.dialogue.open(AjoutProduitComponent,{ width:'700px'});
+const refDialogue=this.dialogue.open(AjoutProduitComponent,{ width:'700px',height:'70%'});
 refDialogue.afterClosed().subscribe(result => {
   if(result==true){
     this.produitService.getAllProduit().subscribe((response) => {

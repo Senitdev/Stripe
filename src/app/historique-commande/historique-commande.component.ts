@@ -1,12 +1,13 @@
 import { CommonModule } from '@angular/common';
 import { Component, OnInit } from '@angular/core';
+import { MatDialogClose } from '@angular/material/dialog';
 import { ActivatedRoute } from '@angular/router';
 import { ProduitService } from '../service/produit.service';
 
 @Component({
   selector: 'app-historique-commande',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule,MatDialogClose],
   templateUrl: './historique-commande.component.html',
   styleUrl: './historique-commande.component.css'
 })

@@ -18,10 +18,12 @@
     <input type="number" formControlName="qte" required="">
     <label>Prix Unitaire</label>
     <input type="text" placeholder="Prix unitaire" formControlName="prix" required="">
+    <label></label>
+    <div class="select">
     <select formControlName="categorie">
       <option  *ngFor="let item of listeCategorie" [value]="item.libelle">{{item.libelle}}</option>
     </select>
-
+  </div>
     <button class="btn-valider" [disabled]="formProduit.invalid" (click)="sendFile()" [mat-dialog-close]="true">Valider</button>
   </form>
 </div>

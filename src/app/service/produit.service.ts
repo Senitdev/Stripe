@@ -60,4 +60,10 @@ return this.http.get(this.url+"/produit/"+id);
   promotion(produit:FormData){
     return this.http.post(this.url+"/produit/promo",produit);
   }
+  inscription(user:any){
+  return this.http.post(this.url+"/utilisateur",user);
+  }
+  getAllUser(){
+return this.http.get(this.url+"/utilisateur");
+  }
 }

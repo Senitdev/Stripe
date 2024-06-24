@@ -1,0 +1,39 @@
+nav{
+  margin: 5px;
+  padding: 5px;
+  position:absolute;
+  left:30%;
+  top:1%;
+  width: 35%;
+}
+div{
+  padding: 5px;
+}
+input{
+  height: 30px;
+  border-radius: 5px;
+  border: 2px solid rgb(231, 208, 165);
+  width: 99%;
+}
+img{
+  width: 20%;
+  position: relative;
+  left: 30%;
+}
+.btn_inscrire{
+  width: 101%;
+  height: 35px;
+  background-color: greenyellow;
+  border: 2px solid rgb(241, 210, 151);
+  border-radius: 5px;
+  font-size: 18px;
+}
+.btn_inscrire:hover{
+  background-color: rgb(245, 192, 94);
+  cursor: pointer;
+}
+span{
+  color:red ;
+  font-family: bold;
+  font-size: 18px;
+}
