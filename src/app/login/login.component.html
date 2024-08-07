@@ -1,6 +1,7 @@
 <nav>
   <img src="assets/images/cadeau.png">
 <h1>Bienvenue chez ma boutique</h1>
+<div class="card-body"  *ngIf="formLogin">
   <form [formGroup]="formLogin">
     <div>
       <label for=""> Login</label>
@@ -12,7 +13,7 @@
     </div>
    <div>
     <label>Password</label>
-    <input type="password" formControlName="password">
+    <input type="text" formControlName="password">
     @if(pass!=""){
       <span>{{pass}}</span>
     }
@@ -24,4 +25,5 @@
     <p><a  [routerLink]="['/inscription']" routerLinkActive="router-link-active" >S'inscrire</a></p>
    </div>
   </form>
+  </div>
 </nav>
